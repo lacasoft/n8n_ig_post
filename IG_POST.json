@@ -121,7 +121,7 @@
       "parameters": {
         "httpRequestMethod": "POST",
         "graphApiVersion": "v23.0",
-        "node": "17841465854835981",
+        "node": "={{ $env.INSTAGRAM_BUSINESS_ACCOUNT_ID }}",
         "edge": "media",
         "options": {
           "queryParameters": {
@@ -169,7 +169,7 @@
       "parameters": {
         "httpRequestMethod": "POST",
         "graphApiVersion": "v23.0",
-        "node": "17841465854835981",
+        "node": "={{ $env.INSTAGRAM_BUSINESS_ACCOUNT_ID }}",
         "edge": "media_publish",
         "options": {
           "queryParameters": {

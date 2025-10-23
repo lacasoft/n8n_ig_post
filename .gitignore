@@ -1,0 +1,63 @@
+# ============================================================================
+# GITIGNORE - IG POST GENERATOR
+# ============================================================================
+
+# Variables de entorno (NUNCA hacer commit de credenciales)
+.env
+.env.local
+.env.*.local
+
+# Archivos de configuración con credenciales
+config.json
+credentials.json
+secrets.json
+
+# Logs y datos temporales
+*.log
+logs/
+temp/
+tmp/
+
+# Backups
+*.backup
+*.bak
+backup/
+
+# n8n específicos
+.n8n/
+n8n-data/
+
+# Node modules (si usas scripts auxiliares)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Archivos generados
+dist/
+build/
+output/
+
+# Datos sensibles
+*_SENSITIVE_*
+*_SECRET_*
+tokens/
+keys/
+
+# Imágenes generadas (opcional, descomentar si no quieres trackear)
+# generated_images/
+# *.png
+# *.jpg
+# *.jpeg
